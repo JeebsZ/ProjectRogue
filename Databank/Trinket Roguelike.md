@@ -2,7 +2,8 @@
 
 **Engine:** Godot 4.7.2-stable (win64) (`C:\GAMEDEV\GODOT\Godot_v4.7.2-stable_win64.exe`)  
 **Steam Add-on (Planned for Milestone 5/6):** GodotSteam GDExtension v4.24 (Steamworks SDK 1.65, `codeberg.org/godotsteam`)  
-**Project Folder:** `c:\GAMEDEV\RoguelikeProject`
+**Project Folder:** `c:\GAMEDEV\RoguelikeProject`  
+**GitHub Repo:** https://github.com/JeebsZ/ProjectRogue.git (`main`)
 
 ## Design Decisions Locked In
 - **Camera:** Third-person over-the-shoulder (Risk of Rain 2 style) with mouse-look and center crosshair aiming.
