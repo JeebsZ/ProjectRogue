@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="BiomeData" format=3 uid="uid://cyajk8bg5j10n"]
+
+[ext_resource type="Script" uid="uid://pgoxox7b4do1" path="res://scripts/arena/biome_data.gd" id="1_biome"]
+
+[resource]
+script = ExtResource("1_biome")
+biome_id = &"volcanic_core"
+display_name = "VOLCANIC CORE"
+floor_color = Color(0.22, 0.17, 0.18, 1)
+ring_accent_color = Color(1, 0.4, 0.12, 1)
+prop_color = Color(0.36, 0.2, 0.18, 1)
+sky_top_color = Color(0.28, 0.08, 0.08, 1)
+sky_horizon_color = Color(0.82, 0.34, 0.14, 1)
+sun_color = Color(1, 0.72, 0.45, 1)
+hologram_color = Color(1, 0.5, 0.16, 0.68)
+overhang_count = 5
+ramp_count = 8
+cover_wall_count = 8
+prop_height_scale = 1.2
+hazard_type = 3
+hazard_interval_seconds = 3.6
+hazard_telegraph_seconds = 1.25
+hazard_damage = 22.0
+hazard_radius = 3.8
+hazard_color = Color(1, 0.36, 0.08, 0.92)

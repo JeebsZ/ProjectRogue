@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EvolutionRecipe" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/evolution_recipe.gd" id="1_rec"]
+
+[resource]
+script = ExtResource("1_rec")
+recipe_id = &"evo_poison_armor"
+result_name = "Toxin"
+result_description = "Poison + Armor: % Max HP corrosive DPS & weakens enemies (+35% dmg taken)."
+result_color = Color(0.28, 0.96, 0.26, 1)
+is_fusion = false
+primary_augment_id = &"poison"
+secondary_augment_id = &""
+required_trinket_id = &"armor"
+priority = 5

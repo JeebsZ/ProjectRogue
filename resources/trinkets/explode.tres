@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="TrinketExplode" format=3 uid="uid://cmeoimumfhpbr"]
+
+[ext_resource type="Script" uid="uid://biebn00fpx4mv" path="res://scripts/trinkets/trinket_explode.gd" id="1_explode"]
+
+[resource]
+script = ExtResource("1_explode")
+blast_duration = 0.3
+trinket_id = &"explode"
+display_name = "Explode"
+short_description = "Explodes on impact"
+flavor_text = "\"Handle with reckless care.\""
+accent_color = Color(1, 0.48, 0.16, 1)
+evolved_name = "Supernova"
+evolved_description = "Massive explosion on impact"
+evolved_color = Color(1, 0.78, 0.22, 1)
+upgrade_stat_hint = "+Blast Radius, +Damage, +Duration"

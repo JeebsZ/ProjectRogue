@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="TrinketEnlarge" format=3 uid="uid://ct4h7nipdidqn"]
+
+[ext_resource type="Script" uid="uid://n20vminqtq2y" path="res://scripts/trinkets/trinket_enlarge.gd" id="1_enlarge"]
+
+[resource]
+script = ExtResource("1_enlarge")
+trinket_id = &"enlarge"
+display_name = "Enlarge"
+short_description = "Makes bullets larger"
+flavor_text = "\"Subtlety is overrated.\""
+accent_color = Color(0.68, 0.42, 1, 1)
+evolved_name = "Colossal"
+evolved_description = "Makes bullets colossal"
+evolved_color = Color(0.92, 0.55, 1, 1)
+upgrade_stat_hint = "+Size, +Hit Area, +Damage"

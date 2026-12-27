@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/character_data.gd" id="1_char_data"]
+
+[resource]
+script = ExtResource("1_char_data")
+character_id = &"blademaster"
+display_name = "Blademaster"
+kit_type = 1
+body_color = Color(0.86, 0.24, 0.34, 1)
+max_health = 130.0
+hit_invulnerability_seconds = 1.0
+move_speed = 9.2
+sprint_speed = 14.0
+dash_speed = 28.0
+dash_cooldown = 1.4
+skill_m1_name = "Slash"
+skill_m2_name = "Wave"
+skill_shift_name = "Dash"
+skill_r_name = "Whirl"
+secondary_cooldown = 3.5
+ultimate_cooldown = 11.0
+ultimate_duration = 2.4

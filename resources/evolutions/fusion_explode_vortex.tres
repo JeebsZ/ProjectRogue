@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EvolutionRecipe" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/evolution_recipe.gd" id="1_rec"]
+
+[resource]
+script = ExtResource("1_rec")
+recipe_id = &"fusion_explode_vortex"
+result_name = "Supernova Singularity"
+result_description = "Fuses Explode + Vortex into 1 orb: pulls mobs into a collapsing blackhole detonation!"
+result_color = Color(0.95, 0.35, 1, 1)
+is_fusion = true
+primary_augment_id = &"explode"
+secondary_augment_id = &"vortex"
+required_trinket_id = &""
+priority = 10

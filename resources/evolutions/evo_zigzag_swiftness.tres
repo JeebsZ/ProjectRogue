@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EvolutionRecipe" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/evolution_recipe.gd" id="1_rec"]
+
+[resource]
+script = ExtResource("1_rec")
+recipe_id = &"evo_zigzag_swiftness"
+result_name = "Storm Weave"
+result_description = "Zigzag + Swiftness: hyper-fast lightning weave paths & Flash-dodge surges."
+result_color = Color(0.32, 0.98, 0.56, 1)
+is_fusion = false
+primary_augment_id = &"zigzag"
+secondary_augment_id = &""
+required_trinket_id = &"swiftness"
+priority = 5

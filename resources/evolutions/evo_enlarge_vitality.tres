@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EvolutionRecipe" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/evolution_recipe.gd" id="1_rec"]
+
+[resource]
+script = ExtResource("1_rec")
+recipe_id = &"evo_enlarge_vitality"
+result_name = "Colossal"
+result_description = "Enlarge + Vitality: 4x colossal projectiles, blasts, and sprint trail width."
+result_color = Color(0.76, 0.42, 1, 1)
+is_fusion = false
+primary_augment_id = &"enlarge"
+secondary_augment_id = &""
+required_trinket_id = &"vitality"
+priority = 5

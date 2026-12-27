@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TrinketVortex" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/trinket_vortex.gd" id="1_vtx"]
+
+[resource]
+script = ExtResource("1_vtx")
+trinket_id = &"vortex"
+display_name = "Vortex"
+short_description = "Pulls enemies inward on impact"
+flavor_text = "\"Nowhere left to run.\""
+accent_color = Color(0.62, 0.25, 1, 1)
+max_level = 10
+evolved_name = "Blackhole"
+evolved_description = "Sucks, melts, then flings!"
+evolved_color = Color(0.88, 0.45, 1, 1)
+upgrade_stat_hint = "+Pull Radius & Force"
+base_pull_radius = 5.5
+per_level_radius_bonus = 0.5
+base_pull_strength = 13.0

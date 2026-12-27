@@ -1,0 +1,76 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/run_end_ui.gd" id="1_run_end"]
+[ext_resource type="Theme" path="res://resources/ui/arcade_theme.tres" id="2_theme"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_end"]
+bg_color = Color(0.07, 0.08, 0.12, 0.94)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.85, 0.35, 0.35, 0.9)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[node name="RunEndScreen" type="CanvasLayer"]
+process_mode = 3
+layer = 6
+script = ExtResource("1_run_end")
+
+[node name="Overlay" type="ColorRect" parent="."]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+color = Color(0, 0, 0, 0.68)
+
+[node name="Center" type="CenterContainer" parent="Overlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Box" type="PanelContainer" parent="Overlay/Center"]
+custom_minimum_size = Vector2(420, 260)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_end")
+
+[node name="Margin" type="MarginContainer" parent="Overlay/Center/Box"]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 22
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 22
+
+[node name="VBox" type="VBoxContainer" parent="Overlay/Center/Box/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="Overlay/Center/Box/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+text = "YOU DIED"
+horizontal_alignment = 1
+
+[node name="StatsLabel" type="Label" parent="Overlay/Center/Box/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Time Survived: 00:00"
+horizontal_alignment = 1
+
+[node name="RestartButton" type="Button" parent="Overlay/Center/Box/Margin/VBox"]
+custom_minimum_size = Vector2(200, 44)
+layout_mode = 2
+size_flags_horizontal = 4
+focus_mode = 0
+theme_override_font_sizes/font_size = 18
+text = "Restart Run"

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EvolutionRecipe" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/evolution_recipe.gd" id="1_rec"]
+
+[resource]
+script = ExtResource("1_rec")
+recipe_id = &"fusion_zigzag_twin"
+result_name = "Tesla Helix"
+result_description = "Fuses Zigzag + Twin into 1 orb: opposing lightning helix volleys & dual zigzag trails!"
+result_color = Color(0.35, 1, 0.72, 1)
+is_fusion = true
+primary_augment_id = &"zigzag"
+secondary_augment_id = &"twin"
+required_trinket_id = &""
+priority = 10

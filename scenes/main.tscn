@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://86wdbm1ceqm"]
+
+[ext_resource type="PackedScene" path="res://scenes/arena/arena.tscn" id="1_arena"]
+[ext_resource type="Script" uid="uid://cxxu5ydrvam5a" path="res://scripts/combat/combat_authority.gd" id="2_authority"]
+[ext_resource type="PackedScene" path="res://scenes/combat/projectile_pool.tscn" id="3_pool"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="4_player"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="5_hud"]
+[ext_resource type="PackedScene" path="res://scenes/vfx/vfx_pool.tscn" id="6_vfx_pool"]
+[ext_resource type="PackedScene" path="res://scenes/audio/sfx_pool.tscn" id="7_sfx_pool"]
+[ext_resource type="PackedScene" path="res://scenes/ui/damage_number_pool.tscn" id="8_dmg_pool"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/enemy_pool.tscn" id="9_enemy_pool"]
+[ext_resource type="PackedScene" path="res://scenes/combat/xp_pool.tscn" id="10_xp_pool"]
+[ext_resource type="Script" uid="uid://s8hcfrb81kby" path="res://scripts/core/run_manager.gd" id="11_run_mgr"]
+[ext_resource type="PackedScene" path="res://scenes/ui/level_up_screen.tscn" id="12_lvl_ui"]
+[ext_resource type="PackedScene" path="res://scenes/ui/run_end_screen.tscn" id="13_end_ui"]
+[ext_resource type="Script" uid="uid://cciu7aurgs24m" path="res://scripts/trinkets/trinket_effect.gd" id="14_trinket_base"]
+[ext_resource type="Resource" uid="uid://utaoo0ar0mcd" path="res://resources/trinkets/twin.tres" id="15_twin"]
+[ext_resource type="Resource" uid="uid://ct4h7nipdidqn" path="res://resources/trinkets/enlarge.tres" id="16_enlarge"]
+[ext_resource type="Resource" uid="uid://clr4qxg88575" path="res://resources/trinkets/zigzag.tres" id="17_zigzag"]
+[ext_resource type="Resource" uid="uid://cmeoimumfhpbr" path="res://resources/trinkets/explode.tres" id="18_explode"]
+[ext_resource type="PackedScene" path="res://scenes/combat/health_pack_pool.tscn" id="19_hp_pool"]
+[ext_resource type="Resource" path="res://resources/augments/vitality.tres" id="20_vitality"]
+[ext_resource type="Resource" path="res://resources/augments/swiftness.tres" id="21_swiftness"]
+[ext_resource type="Resource" path="res://resources/augments/armor.tres" id="22_armor"]
+[ext_resource type="Resource" path="res://resources/augments/haste.tres" id="23_haste"]
+[ext_resource type="Resource" path="res://resources/trinkets/ignite.tres" id="24_ignite"]
+[ext_resource type="Resource" path="res://resources/trinkets/poison.tres" id="25_poison"]
+[ext_resource type="Resource" path="res://resources/trinkets/vortex.tres" id="26_vortex"]
+[ext_resource type="Resource" path="res://resources/trinkets/echo.tres" id="27_echo"]
+[ext_resource type="Resource" path="res://resources/augments/ult_cdr.tres" id="28_ult_cdr"]
+[ext_resource type="Resource" path="res://resources/augments/m2_stack.tres" id="29_m2_stack"]
+[ext_resource type="Script" uid="uid://b2ur7y3befdqa" path="res://scripts/trinkets/evolution_recipe.gd" id="30_evo_script"]
+[ext_resource type="Resource" path="res://resources/evolutions/fusion_explode_vortex.tres" id="31_f1"]
+[ext_resource type="Resource" path="res://resources/evolutions/fusion_ignite_poison.tres" id="32_f2"]
+[ext_resource type="Resource" path="res://resources/evolutions/fusion_twin_echo.tres" id="33_f3"]
+[ext_resource type="Resource" path="res://resources/evolutions/fusion_enlarge_explode.tres" id="34_f4"]
+[ext_resource type="Resource" path="res://resources/evolutions/fusion_zigzag_twin.tres" id="35_f5"]
+[ext_resource type="Resource" path="res://resources/evolutions/fusion_vortex_ignite.tres" id="36_f6"]
+[ext_resource type="Resource" path="res://resources/evolutions/evo_explode_bandolier.tres" id="37_e1"]
+[ext_resource type="Resource" path="res://resources/evolutions/evo_vortex_chrono.tres" id="38_e2"]
+[ext_resource type="Resource" path="res://resources/evolutions/evo_ignite_vitality.tres" id="39_e3"]
+[ext_resource type="Resource" path="res://resources/evolutions/evo_poison_armor.tres" id="40_e4"]
+[ext_resource type="Resource" path="res://resources/evolutions/evo_twin_haste.tres" id="41_e5"]
+[ext_resource type="Resource" path="res://resources/evolutions/evo_zigzag_swiftness.tres" id="42_e6"]
+[ext_resource type="Resource" path="res://resources/evolutions/evo_enlarge_vitality.tres" id="43_e7"]
+[ext_resource type="Resource" path="res://resources/evolutions/evo_echo_chrono.tres" id="44_e8"]
+[ext_resource type="PackedScene" path="res://scenes/ui/debug_sandbox.tscn" id="45_debug"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sky"]
+sky_top_color = Color(0.24, 0.42, 0.68, 1)
+sky_horizon_color = Color(0.65, 0.74, 0.84, 1)
+ground_bottom_color = Color(0.18, 0.2, 0.24, 1)
+ground_horizon_color = Color(0.45, 0.5, 0.56, 1)
+
+[sub_resource type="Sky" id="Sky_main"]
+sky_material = SubResource("ProceduralSkyMaterial_sky")
+
+[sub_resource type="Environment" id="Environment_main"]
+background_mode = 2
+sky = SubResource("Sky_main")
+ambient_light_source = 3
+tonemap_mode = 2
+
+[node name="Main" type="Node3D" unique_id=916398561]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=163138105]
+environment = SubResource("Environment_main")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=363317645]
+transform = Transform3D(0.866025, -0.353553, 0.353553, 0, 0.707107, 0.707107, -0.5, -0.612372, 0.612372, 0, 18, 0)
+shadow_enabled = true
+
+[node name="Arena" parent="." unique_id=1057430768 instance=ExtResource("1_arena")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06376052, 0.024887979, -0.07029271)
+
+[node name="CombatAuthority" type="Node" parent="." unique_id=935198066]
+script = ExtResource("2_authority")
+
+[node name="ProjectilePool" parent="CombatAuthority" unique_id=1525817532 instance=ExtResource("3_pool")]
+
+[node name="VfxPool" parent="." unique_id=1322171237 instance=ExtResource("6_vfx_pool")]
+
+[node name="SfxPool" parent="." unique_id=309080709 instance=ExtResource("7_sfx_pool")]
+
+[node name="EnemyPool" parent="." unique_id=740291190 instance=ExtResource("9_enemy_pool")]
+
+[node name="XpPool" parent="." unique_id=408444972 instance=ExtResource("10_xp_pool")]
+
+[node name="HealthPackPool" parent="." unique_id=43740808 instance=ExtResource("19_hp_pool")]
+
+[node name="Player" parent="." unique_id=183706262 instance=ExtResource("4_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 6)
+combat_authority_path = NodePath("../CombatAuthority")
+vfx_pool_path = NodePath("../VfxPool")
+
+[node name="RunManager" type="Node" parent="." unique_id=2104512318]
+script = ExtResource("11_run_mgr")
+available_trinkets = Array[ExtResource("14_trinket_base")]([ExtResource("15_twin"), ExtResource("16_enlarge"), ExtResource("17_zigzag"), ExtResource("18_explode"), ExtResource("24_ignite"), ExtResource("25_poison"), ExtResource("26_vortex"), ExtResource("27_echo"), ExtResource("20_vitality"), ExtResource("21_swiftness"), ExtResource("22_armor"), ExtResource("23_haste"), ExtResource("28_ult_cdr"), ExtResource("29_m2_stack")])
+evolution_recipes = Array[ExtResource("30_evo_script")]([ExtResource("31_f1"), ExtResource("32_f2"), ExtResource("33_f3"), ExtResource("34_f4"), ExtResource("35_f5"), ExtResource("36_f6"), ExtResource("37_e1"), ExtResource("38_e2"), ExtResource("39_e3"), ExtResource("40_e4"), ExtResource("41_e5"), ExtResource("42_e6"), ExtResource("43_e7"), ExtResource("44_e8")])
+
+[node name="HUD" parent="." unique_id=455562266 instance=ExtResource("5_hud")]
+combat_authority_path = NodePath("../CombatAuthority")
+player_path = NodePath("../Player")
+
+[node name="DamageNumberPool" parent="." unique_id=1425476477 instance=ExtResource("8_dmg_pool")]
+
+[node name="LevelUpScreen" parent="." unique_id=158337123 instance=ExtResource("12_lvl_ui")]
+
+[node name="RunEndScreen" parent="." unique_id=341308441 instance=ExtResource("13_end_ui")]
+
+[node name="DebugSandbox" parent="." unique_id=1317350465 instance=ExtResource("45_debug")]

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PlayerAugment" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/player_augment.gd" id="1_aug"]
+
+[resource]
+script = ExtResource("1_aug")
+trinket_id = &"armor"
+display_name = "Iron Plating"
+short_description = "+8% Damage Reduction"
+flavor_text = "\"Let them break against you.\""
+accent_color = Color(0.72, 0.78, 0.88, 1)
+max_level = 10
+evolved_name = "Juggernaut Shell"
+evolved_description = "Heavy armor plating"
+evolved_color = Color(1, 0.88, 0.45, 1)
+upgrade_stat_hint = "+8% Armor"
+armor_reduction_per_level = 0.08

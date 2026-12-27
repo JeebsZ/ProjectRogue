@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DustBurstConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/vfx/dust_burst_config.gd" id="1_dust_cfg"]
+
+[resource]
+script = ExtResource("1_dust_cfg")
+color = Color(0.78, 0.69, 0.58, 0.92)
+puff_count = 11
+ring_radius = 0.35
+puff_start_scale = 0.26
+puff_peak_scale = 0.44
+outward_speed = 3.4
+rise_speed = 1.25
+drag = 4.5
+lifetime = 0.5

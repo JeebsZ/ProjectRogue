@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://bukygrq5n3ch6"]
+
+[ext_resource type="Script" uid="uid://c3suqs0cu6c2x" path="res://scripts/enemies/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+display_name = "Slow Swarmer"
+color = Color(0.86, 0.24, 0.24, 1)
+hit_radius = 0.62
+max_health = 10.0
+move_speed = 3.6
+xp_reward = 2
+spawn_weight = 3.0

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TrinketEcho" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/trinket_echo.gd" id="1_echo"]
+
+[resource]
+script = ExtResource("1_echo")
+trinket_id = &"echo"
+display_name = "Echo"
+short_description = "Echoes cast 1 time"
+flavor_text = "\"Once is never enough.\""
+accent_color = Color(0.35, 0.85, 1, 1)
+max_level = 10
+evolved_name = "Shadow Clone"
+evolved_description = "Summons 6 Shadow Clones!"
+evolved_color = Color(0.7, 0.96, 1, 1)
+upgrade_stat_hint = "+Echoes (2 at Lv.5, 3 at Lv.10)"
+echo_delay_seconds = 0.34
+echo_damage_ratio = 0.75

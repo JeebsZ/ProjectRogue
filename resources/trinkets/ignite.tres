@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TrinketIgnite" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/trinket_ignite.gd" id="1_ign"]
+
+[resource]
+script = ExtResource("1_ign")
+trinket_id = &"ignite"
+display_name = "Ignite"
+short_description = "Fire bullets with burn chance"
+flavor_text = "\"Watch it all burn.\""
+accent_color = Color(1, 0.36, 0.1, 1)
+max_level = 10
+evolved_name = "Magma"
+evolved_description = "Molten magma burn"
+evolved_color = Color(1, 0.72, 0.18, 1)
+upgrade_stat_hint = "+Burn DPS"
+base_burn_dps = 8.0
+per_level_dps_bonus = 3.0
+burn_duration = 3.2

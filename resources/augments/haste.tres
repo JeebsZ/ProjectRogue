@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PlayerAugment" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/player_augment.gd" id="1_aug"]
+
+[resource]
+script = ExtResource("1_aug")
+trinket_id = &"haste"
+display_name = "Overclock"
+short_description = "+10% Fire Rate & Dash CD"
+flavor_text = "\"Push every gear past redline.\""
+accent_color = Color(1, 0.72, 0.2, 1)
+max_level = 10
+evolved_name = "Hyperdrive"
+evolved_description = "Rapid fire & instant dash"
+evolved_color = Color(1, 0.92, 0.35, 1)
+upgrade_stat_hint = "+10% Fire Rate, -8% Dash CD"
+dash_cooldown_reduction_per_level = 0.08
+fire_rate_pct_per_level = 0.1

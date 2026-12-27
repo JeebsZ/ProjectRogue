@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="TrinketZigzag" format=3 uid="uid://clr4qxg88575"]
+
+[ext_resource type="Script" uid="uid://cq4eekfe13phj" path="res://scripts/trinkets/trinket_zigzag.gd" id="1_zigzag"]
+
+[resource]
+script = ExtResource("1_zigzag")
+wave_amplitude = 14.0
+wave_frequency = 15.0
+trinket_id = &"zigzag"
+display_name = "Zigzag"
+short_description = "Makes bullets zigzag"
+flavor_text = "\"Never walk a straight line.\""
+accent_color = Color(0.32, 0.92, 0.56, 1)
+evolved_name = "Storm Weave"
+evolved_description = "Makes bullets wildly zigzag"
+evolved_color = Color(0.55, 1, 0.35, 1)
+upgrade_stat_hint = "+Weave Width, +Speed"

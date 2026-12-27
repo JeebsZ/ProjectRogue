@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PlayerAugment" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/player_augment.gd" id="1_aug"]
+
+[resource]
+script = ExtResource("1_aug")
+trinket_id = &"bandolier"
+display_name = "Bandolier"
+short_description = "+M2 Nade Stacks & CDR"
+flavor_text = "\"Always pack a spare.\""
+accent_color = Color(1, 0.56, 0.22, 1)
+max_level = 10
+evolved_name = "Ordnance Belt"
+evolved_description = "6 stacked grenades!"
+evolved_color = Color(1, 0.82, 0.3, 1)
+upgrade_stat_hint = "+M2 Charges & -6% M2 CD"
+m2_extra_charges_per_2_levels = 1
+m2_cooldown_reduction_per_level = 0.06

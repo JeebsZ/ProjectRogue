@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PlayerAugment" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/player_augment.gd" id="1_aug"]
+
+[resource]
+script = ExtResource("1_aug")
+trinket_id = &"chrono_core"
+display_name = "Chrono Core"
+short_description = "-10% Ultimate Cooldown"
+flavor_text = "\"Time bends to the bold.\""
+accent_color = Color(0.95, 0.78, 0.22, 1)
+max_level = 10
+evolved_name = "Timebreaker"
+evolved_description = "Rapid Ult + longer spin"
+evolved_color = Color(1, 0.94, 0.45, 1)
+upgrade_stat_hint = "-10% R Cooldown"
+ult_cooldown_reduction_per_level = 0.1
+ult_duration_bonus_evolved = 1.2

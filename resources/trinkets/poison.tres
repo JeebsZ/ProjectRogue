@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TrinketPoison" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/trinket_poison.gd" id="1_psn"]
+
+[resource]
+script = ExtResource("1_psn")
+trinket_id = &"poison"
+display_name = "Poison"
+short_description = "Toxic bullets with poison chance"
+flavor_text = "\"A slow, stacking rot.\""
+accent_color = Color(0.28, 0.92, 0.22, 1)
+max_level = 10
+evolved_name = "Toxin"
+evolved_description = "%HP lethal toxin & weakens"
+evolved_color = Color(0.55, 1, 0.25, 1)
+upgrade_stat_hint = "+Stacking Poison"
+base_poison_dps = 4.5
+per_level_dps_bonus = 1.8
+poison_duration = 4.5

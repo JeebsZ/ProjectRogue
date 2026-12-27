@@ -1,0 +1,102 @@
+[gd_scene load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://scripts/arena/holo_arena_controller.gd" id="1_holo_arena"]
+[ext_resource type="Script" path="res://scripts/arena/biome_data.gd" id="2_biome_data"]
+[ext_resource type="Resource" path="res://resources/biomes/sunken_ruins.tres" id="3_ruins"]
+[ext_resource type="Resource" path="res://resources/biomes/frost_spire.tres" id="4_frost"]
+[ext_resource type="Resource" path="res://resources/biomes/volcanic_core.tres" id="5_volcanic"]
+[ext_resource type="Resource" path="res://resources/biomes/cyber_grid.tres" id="6_cyber"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_floor"]
+top_radius = 49.0
+bottom_radius = 49.0
+height = 1.0
+radial_segments = 64
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_floor"]
+height = 1.0
+radius = 49.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_center_base"]
+albedo_color = Color(0.18, 0.21, 0.27, 1)
+metallic = 0.55
+roughness = 0.45
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_center_base"]
+material = SubResource("StandardMaterial3D_center_base")
+top_radius = 3.2
+bottom_radius = 3.8
+height = 0.45
+radial_segments = 16
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_center_base"]
+height = 0.45
+radius = 3.6
+
+[sub_resource type="TorusMesh" id="TorusMesh_center_ring"]
+material = SubResource("StandardMaterial3D_center_base")
+inner_radius = 2.6
+outer_radius = 3.4
+rings = 16
+ring_segments = 8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_core"]
+top_radius = 1.2
+bottom_radius = 1.6
+height = 0.5
+radial_segments = 12
+
+[sub_resource type="TorusMesh" id="TorusMesh_scan_wave"]
+inner_radius = 0.94
+outer_radius = 1.0
+rings = 48
+ring_segments = 8
+
+[node name="Arena" type="Node3D"]
+script = ExtResource("1_holo_arena")
+biomes = Array[ExtResource("2_biome_data")]([ExtResource("3_ruins"), ExtResource("4_frost"), ExtResource("5_volcanic"), ExtResource("6_cyber")])
+
+[node name="Floor" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor"]
+mesh = SubResource("CylinderMesh_floor")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor"]
+shape = SubResource("CylinderShape3D_floor")
+
+[node name="Centerpiece" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="BaseMesh" type="MeshInstance3D" parent="Centerpiece"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22, 0)
+mesh = SubResource("CylinderMesh_center_base")
+
+[node name="BaseCol" type="CollisionShape3D" parent="Centerpiece"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22, 0)
+shape = SubResource("CylinderShape3D_center_base")
+
+[node name="CenterRing" type="Node3D" parent="Centerpiece"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, 0)
+
+[node name="RingMesh" type="MeshInstance3D" parent="Centerpiece/CenterRing"]
+mesh = SubResource("TorusMesh_center_ring")
+
+[node name="CoreMesh" type="MeshInstance3D" parent="Centerpiece"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+mesh = SubResource("CylinderMesh_core")
+
+[node name="OuterMechanismRing" type="Node3D" parent="."]
+
+[node name="ScanWave" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+visible = false
+cast_shadow = 0
+mesh = SubResource("TorusMesh_scan_wave")
+
+[node name="BiomeProps" type="Node3D" parent="."]
+
+[node name="MechanismSfxPlayer" type="AudioStreamPlayer" parent="."]

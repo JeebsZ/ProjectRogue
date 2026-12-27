@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://id1kfpq2duwe"]
+
+[ext_resource type="Script" uid="uid://l5jb1nyeuswx" path="res://scripts/player/character_data.gd" id="1_char_data"]
+
+[resource]
+script = ExtResource("1_char_data")

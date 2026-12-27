@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://cqw3x5l7sjeun"]
+
+[ext_resource type="Script" uid="uid://c3suqs0cu6c2x" path="res://scripts/enemies/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+enemy_id = &"spitter"
+display_name = "Ranged Spitter"
+color = Color(0.68, 0.28, 0.92, 1)
+visual_scale = Vector3(0.9, 1.15, 0.9)
+max_health = 12.0
+move_speed = 3.1
+contact_damage = 8.0
+xp_reward = 4
+is_ranged = true
+preferred_range = 13.0
+fire_cooldown = 2.6

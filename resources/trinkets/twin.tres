@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="TrinketTwin" format=3 uid="uid://utaoo0ar0mcd"]
+
+[ext_resource type="Script" uid="uid://ch7qh1n0i7n6r" path="res://scripts/trinkets/trinket_twin.gd" id="1_twin"]
+
+[resource]
+script = ExtResource("1_twin")
+damage_multiplier = 0.75
+trinket_id = &"twin"
+display_name = "Twin"
+short_description = "Splits bullets into 2"
+flavor_text = "\"Twice the trouble.\""
+accent_color = Color(0.28, 0.76, 1, 1)
+evolved_name = "Prism Split"
+evolved_description = "Splits bullets into 4"
+evolved_color = Color(0.45, 0.95, 1, 1)
+upgrade_stat_hint = "+Damage, +Speed (3 splits at Lv.5, 4 at Lv.10)"

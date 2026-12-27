@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="BiomeData" format=3 uid="uid://bl20hp1lq4qvl"]
+
+[ext_resource type="Script" uid="uid://pgoxox7b4do1" path="res://scripts/arena/biome_data.gd" id="1_biome"]
+
+[resource]
+script = ExtResource("1_biome")
+biome_id = &"sunken_ruins"
+floor_color = Color(0.46, 0.4, 0.33, 1)
+prop_color = Color(0.58, 0.47, 0.36, 1)
+sky_top_color = Color(0.22, 0.42, 0.7, 1)
+sky_horizon_color = Color(0.78, 0.69, 0.56, 1)
+sun_color = Color(1, 0.95, 0.84, 1)
+hologram_color = Color(0.25, 0.92, 1, 0.65)
+hazard_type = 1
+hazard_interval_seconds = 5.0
+hazard_telegraph_seconds = 1.0
+hazard_damage = 0.0
+hazard_radius = 3.0
+hazard_color = Color(0.35, 0.95, 0.82, 0.85)

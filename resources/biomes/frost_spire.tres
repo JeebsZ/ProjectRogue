@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="BiomeData" format=3 uid="uid://c2u4rrh1h4h0u"]
+
+[ext_resource type="Script" uid="uid://pgoxox7b4do1" path="res://scripts/arena/biome_data.gd" id="1_biome"]
+
+[resource]
+script = ExtResource("1_biome")
+biome_id = &"frost_spire"
+display_name = "FROST SPIRE"
+floor_color = Color(0.58, 0.74, 0.88, 1)
+ring_accent_color = Color(0.35, 0.9, 1, 1)
+prop_color = Color(0.4, 0.64, 0.86, 1)
+sky_top_color = Color(0.14, 0.28, 0.52, 1)
+sky_horizon_color = Color(0.68, 0.84, 0.96, 1)
+sun_color = Color(0.88, 0.96, 1, 1)
+hologram_color = Color(0.45, 0.96, 1, 0.68)
+bridge_count = 4
+arch_count = 3
+pillar_count = 10
+cover_wall_count = 4
+prop_height_scale = 1.45
+hazard_type = 2
+floor_traction = 0.16
+speed_multiplier = 1.06
+hazard_interval_seconds = 2.4
+hazard_telegraph_seconds = 1.05
+hazard_radius = 2.8
+hazard_color = Color(0.45, 0.92, 1, 0.9)

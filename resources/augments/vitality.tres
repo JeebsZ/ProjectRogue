@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PlayerAugment" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/player_augment.gd" id="1_aug"]
+
+[resource]
+script = ExtResource("1_aug")
+trinket_id = &"vitality"
+display_name = "Vitality Core"
+short_description = "+20 Max HP & heals"
+flavor_text = "\"Built to outlast the swarm.\""
+accent_color = Color(0.95, 0.28, 0.38, 1)
+max_level = 10
+evolved_name = "Immortal Vessel"
+evolved_description = "Huge HP + passive regen"
+evolved_color = Color(1, 0.52, 0.65, 1)
+upgrade_stat_hint = "+20 Max HP"
+max_hp_per_level = 20.0
+hp_regen_when_evolved = 4.0

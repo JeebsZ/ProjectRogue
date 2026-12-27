@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EvolutionRecipe" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/evolution_recipe.gd" id="1_rec"]
+
+[resource]
+script = ExtResource("1_rec")
+recipe_id = &"fusion_twin_echo"
+result_name = "Phantom Barrage"
+result_description = "Fuses Twin + Echo into 1 orb: multi-split volleys + 6 holographic shadow clones!"
+result_color = Color(0.3, 0.96, 1, 1)
+is_fusion = true
+primary_augment_id = &"twin"
+secondary_augment_id = &"echo"
+required_trinket_id = &""
+priority = 10

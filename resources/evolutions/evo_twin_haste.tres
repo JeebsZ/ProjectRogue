@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EvolutionRecipe" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/evolution_recipe.gd" id="1_rec"]
+
+[resource]
+script = ExtResource("1_rec")
+recipe_id = &"evo_twin_haste"
+result_name = "Prism Split"
+result_description = "Twin + Haste: 4-way volley splits, 4 dash charges, and 4 parallel sprint trails."
+result_color = Color(0.24, 0.88, 1, 1)
+is_fusion = false
+primary_augment_id = &"twin"
+secondary_augment_id = &""
+required_trinket_id = &"haste"
+priority = 5

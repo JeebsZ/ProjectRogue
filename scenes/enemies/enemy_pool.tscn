@@ -1,0 +1,24 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_pool.gd" id="1_enemy_pool"]
+[ext_resource type="Script" path="res://scripts/enemies/enemy_data.gd" id="2_enemy_data"]
+[ext_resource type="Resource" path="res://resources/enemies/swarmer.tres" id="3_swarmer"]
+[ext_resource type="Resource" path="res://resources/enemies/rusher.tres" id="4_rusher"]
+[ext_resource type="Resource" path="res://resources/enemies/spitter.tres" id="5_spitter"]
+[ext_resource type="Resource" path="res://resources/enemies/sky_hooker.tres" id="6_sky_hooker"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_enemy"]
+radius = 0.42
+height = 1.75
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_enemy"]
+vertex_color_use_as_albedo = true
+roughness = 0.68
+
+[node name="EnemyPool" type="Node3D"]
+script = ExtResource("1_enemy_pool")
+enemy_types = Array[ExtResource("2_enemy_data")]([ExtResource("3_swarmer"), ExtResource("4_rusher"), ExtResource("5_spitter"), ExtResource("6_sky_hooker")])
+enemy_mesh = SubResource("CapsuleMesh_enemy")
+enemy_material = SubResource("StandardMaterial3D_enemy")
+
+[node name="MultiMeshInstance3D" type="MultiMeshInstance3D" parent="."]

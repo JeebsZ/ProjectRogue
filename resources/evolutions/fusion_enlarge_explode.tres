@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EvolutionRecipe" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/trinkets/evolution_recipe.gd" id="1_rec"]
+
+[resource]
+script = ExtResource("1_rec")
+recipe_id = &"fusion_enlarge_explode"
+result_name = "Tactical Nuke"
+result_description = "Fuses Enlarge + Explode into 1 orb: colossal swelling detonations & giant landmines!"
+result_color = Color(1, 0.55, 0.12, 1)
+is_fusion = true
+primary_augment_id = &"explode"
+secondary_augment_id = &"enlarge"
+required_trinket_id = &""
+priority = 10
